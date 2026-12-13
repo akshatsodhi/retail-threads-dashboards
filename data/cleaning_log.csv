@@ -1,0 +1,17 @@
+Column,Issue,Records,Treatment,Justification
+Selling_Price,"5,000 missing",5000,Left missing (not imputed),Missingness is unrelated to every observed variable (see tests); imputing would create a spike at one value and shrink the spread.
+Selling_Price,Negative values,133,"Set to missing, flagged in Invalid_Selling_Price",A price cannot be negative. Absolute values or constants would invent data. The rest of the record is kept.
+Selling_Price,"Extreme high values (>= 5,000)",482,"Kept, flagged in Flag_High_Price","Values form a separate group far above the typical range (largest typical value 3,839). They may be genuine premium items, so they are flagged and not deleted."
+Cost_Price,Non-positive values,589,"Set to missing, flagged in Invalid_Cost_Price",A cost cannot be negative.
+Cost_Price,"Extreme high values (>= 3,000)",500,"Kept, flagged in Flag_High_Price",Same reasoning as Selling_Price; the two columns are extreme together.
+Discount_Percentage,"5,000 missing",5000,Left missing (not imputed),Discount analysis uses observed discounts only. All observed values lie in the valid 0-50% range.
+Quantity_Sold,Bulk quantities (51-199 units),300,"Kept, flagged in Flag_Bulk_Quantity","Typical quantity is 1-9. Bulk orders could be real, so they stay in the 'all valid' view and are excluded only in the 'typical' view."
+Total_Sales,Non-positive values,654,"Set to missing, flagged in Invalid_Total_Sales",Recorded sales cannot be negative (no refund field is documented).
+Purchase_Frequency,Negative values,2304,"Set to missing, flagged in Invalid_Purchase_Frequency",A frequency cannot be negative.
+Purchase_Frequency,High values (>= 10),300,"Kept, flagged in Flag_High_Frequency",These are exactly the bulk-quantity records; the largest typical value is 6.6.
+Stock_Availability,"5,000 missing; 192 zeros",5000,Missing left as missing; zero kept as 'Out of stock',Zero stock is a legitimate observation and is not the same as unknown stock.
+Customer_Age,"5,000 missing",5000,Left missing (not imputed),Filling with the median would put about 5% of customers at one age and distort the age distribution.
+Store_Rating,"5,000 missing",5000,Left missing (not imputed),Preserves the original rating distribution; rating charts use observed values only.
+Return_Rate,No issues found,0,No change,All values lie between 0 and 30%.
+Categorical columns,Label consistency,0,No change,"No spelling variants, case differences or stray whitespace were found. Product_Name appears under all five categories, which is noted as a limitation."
+All columns,Exact duplicates,0,No change,No duplicate rows exist.

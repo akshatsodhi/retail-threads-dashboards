@@ -1,0 +1,1204 @@
+{
+  "raw_shape": [
+    100000,
+    20
+  ],
+  "clean_shape": [
+    100000,
+    42
+  ],
+  "rows_with_any_missing_raw": 22702,
+  "rows_with_any_missing_clean_original_cols": 25526,
+  "exact_duplicates": 0,
+  "missing_before": {
+    "Product_Category": 0,
+    "Brand": 0,
+    "Product_Name": 0,
+    "Gender": 0,
+    "Size": 0,
+    "Color": 0,
+    "Season": 0,
+    "Payment_Method": 0,
+    "Customer_Type": 0,
+    "Selling_Price": 5000,
+    "Cost_Price": 0,
+    "Discount_Percentage": 5000,
+    "Quantity_Sold": 0,
+    "Total_Sales": 0,
+    "Stock_Availability": 5000,
+    "Customer_Age": 5000,
+    "Purchase_Frequency": 0,
+    "Store_Rating": 5000,
+    "Return_Rate": 0,
+    "Sales_Category": 0
+  },
+  "missing_after": {
+    "Selling_Price": 5133,
+    "Cost_Price": 589,
+    "Discount_Percentage": 5000,
+    "Quantity_Sold": 0,
+    "Total_Sales": 654,
+    "Stock_Availability": 5000,
+    "Customer_Age": 5000,
+    "Purchase_Frequency": 2304,
+    "Store_Rating": 5000,
+    "Return_Rate": 0,
+    "Product_Category": 0,
+    "Brand": 0,
+    "Product_Name": 0,
+    "Gender": 0,
+    "Size": 0,
+    "Color": 0,
+    "Season": 0,
+    "Payment_Method": 0,
+    "Customer_Type": 0,
+    "Sales_Category": 0
+  },
+  "invalid_counts": {
+    "Selling_Price <= 0": 133,
+    "Cost_Price <= 0": 589,
+    "Total_Sales <= 0": 654,
+    "Purchase_Frequency < 0": 2304,
+    "Customer_Age outside 18-64": 0,
+    "Store_Rating outside 1-5": 0,
+    "Discount_Percentage outside 0-100": 0,
+    "Return_Rate outside 0-100": 0,
+    "Stock_Availability < 0": 0,
+    "Stock_Availability non-integer": 0,
+    "Quantity_Sold < 1": 0
+  },
+  "values_set_to_missing": {
+    "Selling_Price": 133,
+    "Cost_Price": 589,
+    "Total_Sales": 654,
+    "Purchase_Frequency": 2304
+  },
+  "extreme_counts": {
+    "bulk_quantity": 300,
+    "high_price": 500,
+    "high_frequency": 300,
+    "any_extreme": 500,
+    "extreme_but_normal_quantity": 200
+  },
+  "gap_table": [
+    {
+      "variable": "Quantity_Sold",
+      "threshold": 9,
+      "largest_typical_value": 9.0,
+      "smallest_flagged_value": 51.0,
+      "n_flagged_by_gap_rule": 300,
+      "iqr_lower_fence": -3.0,
+      "iqr_upper_fence": 13.0,
+      "n_flagged_by_iqr_rule": 300
+    },
+    {
+      "variable": "Selling_Price",
+      "threshold": 5000,
+      "largest_typical_value": 3839.474550188362,
+      "smallest_flagged_value": 5001.374138442304,
+      "n_flagged_by_gap_rule": 482,
+      "iqr_lower_fence": 141.23168134120067,
+      "iqr_upper_fence": 2863.6649930329895,
+      "n_flagged_by_iqr_rule": 1104
+    },
+    {
+      "variable": "Cost_Price",
+      "threshold": 3000,
+      "largest_typical_value": 2844.5028609056926,
+      "smallest_flagged_value": 3002.8320997972305,
+      "n_flagged_by_gap_rule": 500,
+      "iqr_lower_fence": -84.57583587067131,
+      "iqr_upper_fence": 2093.856933063807,
+      "n_flagged_by_iqr_rule": 1147
+    },
+    {
+      "variable": "Purchase_Frequency",
+      "threshold": 10,
+      "largest_typical_value": 6.57891438757606,
+      "smallest_flagged_value": 10.0,
+      "n_flagged_by_gap_rule": 300,
+      "iqr_lower_fence": -0.7093546207010253,
+      "iqr_upper_fence": 4.721895370362496,
+      "n_flagged_by_iqr_rule": 954
+    }
+  ],
+  "price_quartile_edges": [
+    1163.8348074271194,
+    1502.2716827294164,
+    1843.282399708134
+  ],
+  "skewness_raw": {
+    "Selling_Price": 10.341499277553389,
+    "Cost_Price": 10.013000872294153,
+    "Discount_Percentage": -0.0007124875802207354,
+    "Quantity_Sold": 17.4483466964425,
+    "Total_Sales": -0.011897246121299547,
+    "Stock_Availability": -0.0071785711252847625,
+    "Customer_Age": -0.010082353418543653,
+    "Purchase_Frequency": 13.245363634562304,
+    "Store_Rating": -0.0951313192008812,
+    "Return_Rate": 0.004951297831883566
+  },
+  "skewness_typical": {
+    "Selling_Price": 0.04551684635951218,
+    "Cost_Price": 0.09777637669611774,
+    "Discount_Percentage": -0.0008233956914402519,
+    "Quantity_Sold": 0.0012733701035660195,
+    "Total_Sales": 0.09487218628743255,
+    "Stock_Availability": -0.007267423297736784,
+    "Customer_Age": -0.010315443923416288,
+    "Purchase_Frequency": 0.21774336347032935,
+    "Store_Rating": 0.003999181008466939,
+    "Return_Rate": 0.0047343880143268435
+  },
+  "missingness_tests": {
+    "n_tests": 55,
+    "smallest_p": 0.034759522426529875,
+    "smallest_p_bonferroni": 1.0,
+    "n_significant_after_bonferroni": 0,
+    "table": [
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Product_Category",
+        "test": "chi-square",
+        "p_value": 0.21986633132323916,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Brand",
+        "test": "chi-square",
+        "p_value": 0.8470090997162137,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Season",
+        "test": "chi-square",
+        "p_value": 0.442974422476193,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Gender",
+        "test": "chi-square",
+        "p_value": 0.689882607485752,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Customer_Type",
+        "test": "chi-square",
+        "p_value": 0.7772232780565816,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Payment_Method",
+        "test": "chi-square",
+        "p_value": 0.18008367198814526,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Size",
+        "test": "chi-square",
+        "p_value": 0.11503424639600883,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Quantity_Sold",
+        "test": "Mann-Whitney",
+        "p_value": 0.9899199606662026,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Total_Sales",
+        "test": "Mann-Whitney",
+        "p_value": 0.5805551323075798,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Return_Rate",
+        "test": "Mann-Whitney",
+        "p_value": 0.804983028884691,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Selling_Price",
+        "compared_with": "Purchase_Frequency",
+        "test": "Mann-Whitney",
+        "p_value": 0.38878485689213327,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Product_Category",
+        "test": "chi-square",
+        "p_value": 0.41745400922048725,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Brand",
+        "test": "chi-square",
+        "p_value": 0.4806710369191961,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Season",
+        "test": "chi-square",
+        "p_value": 0.565942485397261,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Gender",
+        "test": "chi-square",
+        "p_value": 0.3644856663304118,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Customer_Type",
+        "test": "chi-square",
+        "p_value": 0.3132504270918702,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Payment_Method",
+        "test": "chi-square",
+        "p_value": 0.806291914299703,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Size",
+        "test": "chi-square",
+        "p_value": 0.5737408488183979,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Quantity_Sold",
+        "test": "Mann-Whitney",
+        "p_value": 0.4075608134558748,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Total_Sales",
+        "test": "Mann-Whitney",
+        "p_value": 0.9654402381466752,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Return_Rate",
+        "test": "Mann-Whitney",
+        "p_value": 0.7019714404278452,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Discount_Percentage",
+        "compared_with": "Purchase_Frequency",
+        "test": "Mann-Whitney",
+        "p_value": 0.6606595257305028,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Product_Category",
+        "test": "chi-square",
+        "p_value": 0.8084839644806852,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Brand",
+        "test": "chi-square",
+        "p_value": 0.7108752104106888,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Season",
+        "test": "chi-square",
+        "p_value": 0.8863234080908956,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Gender",
+        "test": "chi-square",
+        "p_value": 0.034759522426529875,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Customer_Type",
+        "test": "chi-square",
+        "p_value": 0.17488982998097263,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Payment_Method",
+        "test": "chi-square",
+        "p_value": 0.03779117962721606,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Size",
+        "test": "chi-square",
+        "p_value": 0.7515627320761749,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Quantity_Sold",
+        "test": "Mann-Whitney",
+        "p_value": 0.5344425351536306,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Total_Sales",
+        "test": "Mann-Whitney",
+        "p_value": 0.6487939691038389,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Return_Rate",
+        "test": "Mann-Whitney",
+        "p_value": 0.6795868251863431,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Stock_Availability",
+        "compared_with": "Purchase_Frequency",
+        "test": "Mann-Whitney",
+        "p_value": 0.5497894521821021,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Product_Category",
+        "test": "chi-square",
+        "p_value": 0.608662216175097,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Brand",
+        "test": "chi-square",
+        "p_value": 0.2524258927505171,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Season",
+        "test": "chi-square",
+        "p_value": 0.8345239890113061,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Gender",
+        "test": "chi-square",
+        "p_value": 0.5567743847816757,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Customer_Type",
+        "test": "chi-square",
+        "p_value": 0.7661236389902526,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Payment_Method",
+        "test": "chi-square",
+        "p_value": 0.24804225467441327,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Size",
+        "test": "chi-square",
+        "p_value": 0.24929417082327093,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Quantity_Sold",
+        "test": "Mann-Whitney",
+        "p_value": 0.8255614922944794,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Total_Sales",
+        "test": "Mann-Whitney",
+        "p_value": 0.5501049014465962,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Return_Rate",
+        "test": "Mann-Whitney",
+        "p_value": 0.6989960588726727,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Customer_Age",
+        "compared_with": "Purchase_Frequency",
+        "test": "Mann-Whitney",
+        "p_value": 0.7798565872418787,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Product_Category",
+        "test": "chi-square",
+        "p_value": 0.8600561376108603,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Brand",
+        "test": "chi-square",
+        "p_value": 0.19344155949378594,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Season",
+        "test": "chi-square",
+        "p_value": 0.22851944146403722,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Gender",
+        "test": "chi-square",
+        "p_value": 0.5764209960136986,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Customer_Type",
+        "test": "chi-square",
+        "p_value": 0.4206528642472117,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Payment_Method",
+        "test": "chi-square",
+        "p_value": 0.9585010794406714,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Size",
+        "test": "chi-square",
+        "p_value": 0.7397676110329785,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Quantity_Sold",
+        "test": "Mann-Whitney",
+        "p_value": 0.37915567196299904,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Total_Sales",
+        "test": "Mann-Whitney",
+        "p_value": 0.8747736289126056,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Return_Rate",
+        "test": "Mann-Whitney",
+        "p_value": 0.4610296338756612,
+        "p_bonferroni": 1.0
+      },
+      {
+        "variable": "Store_Rating",
+        "compared_with": "Purchase_Frequency",
+        "test": "Mann-Whitney",
+        "p_value": 0.0630414395200246,
+        "p_bonferroni": 1.0
+      }
+    ]
+  },
+  "imputation_comparison": [
+    {
+      "variable": "Selling_Price",
+      "n_missing": 5133,
+      "sd_observed": 973.3438226501297,
+      "sd_median_filled": 948.1088373237204,
+      "sd_category_median_filled": 948.109099380645,
+      "iqr_observed": 679.4475922810147,
+      "iqr_median_filled": 637.5033233392028,
+      "modal_share_observed_pct": 0.00737875130445782,
+      "modal_share_filled_pct": 5.135
+    },
+    {
+      "variable": "Discount_Percentage",
+      "n_missing": 5000,
+      "sd_observed": 14.43110036584536,
+      "sd_median_filled": 14.065693330223091,
+      "sd_category_median_filled": 14.065715937454632,
+      "iqr_observed": 25.003449677086866,
+      "iqr_median_filled": 23.701599661629828,
+      "modal_share_observed_pct": 0.03894736842105263,
+      "modal_share_filled_pct": 5.015
+    },
+    {
+      "variable": "Stock_Availability",
+      "n_missing": 5000,
+      "sd_observed": 144.4725918179791,
+      "sd_median_filled": 140.81450278298553,
+      "sd_category_median_filled": 140.81498793078052,
+      "iqr_observed": 250.0,
+      "iqr_median_filled": 237.0,
+      "modal_share_observed_pct": 0.2463157894736842,
+      "modal_share_filled_pct": 5.185
+    },
+    {
+      "variable": "Customer_Age",
+      "n_missing": 5000,
+      "sd_observed": 13.567101030836662,
+      "sd_median_filled": 13.223578899828487,
+      "sd_category_median_filled": 13.223578899828487,
+      "iqr_observed": 24.0,
+      "iqr_median_filled": 22.0,
+      "modal_share_observed_pct": 2.2399999999999998,
+      "modal_share_filled_pct": 6.988999999999999
+    },
+    {
+      "variable": "Store_Rating",
+      "n_missing": 5000,
+      "sd_observed": 0.5862165174571596,
+      "sd_median_filled": 0.5713730567742323,
+      "sd_category_median_filled": 0.5713731210355761,
+      "iqr_observed": 1.000193336957401,
+      "iqr_median_filled": 0.9486928285661436,
+      "modal_share_observed_pct": 0.5610526315789474,
+      "modal_share_filled_pct": 5.473
+    }
+  ],
+  "key_pairs": [
+    {
+      "x": "Selling_Price",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": 0.5478909853655728,
+      "spearman": 0.007867104712313024
+    },
+    {
+      "x": "Selling_Price",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 94867,
+      "pearson": 0.5490537293403773,
+      "spearman": 0.008070762662884602
+    },
+    {
+      "x": "Selling_Price",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 94385,
+      "pearson": -0.001762861035553398,
+      "spearman": -0.0013204108865675613
+    },
+    {
+      "x": "Cost_Price",
+      "y": "Selling_Price",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": 0.6178819263002597,
+      "spearman": 0.012774302365431183
+    },
+    {
+      "x": "Cost_Price",
+      "y": "Selling_Price",
+      "dataset": "all_valid",
+      "n": 94304,
+      "pearson": 0.6235777030303055,
+      "spearman": 0.01236199641100525
+    },
+    {
+      "x": "Cost_Price",
+      "y": "Selling_Price",
+      "dataset": "typical",
+      "n": 93822,
+      "pearson": -0.0034433970533694746,
+      "spearman": -0.002937839415973158
+    },
+    {
+      "x": "Purchase_Frequency",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 100000,
+      "pearson": 0.6821883233092946,
+      "spearman": 0.014716968705960988
+    },
+    {
+      "x": "Purchase_Frequency",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 97696,
+      "pearson": 0.6950600871102566,
+      "spearman": 0.012325798388012215
+    },
+    {
+      "x": "Purchase_Frequency",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 97200,
+      "pearson": 0.003122399544321659,
+      "spearman": 0.0029244839049612234
+    },
+    {
+      "x": "Discount_Percentage",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": 0.0014510213892495831,
+      "spearman": -0.0007530614151619043
+    },
+    {
+      "x": "Discount_Percentage",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 95000,
+      "pearson": 0.0014510213892495831,
+      "spearman": -0.0007530614151619043
+    },
+    {
+      "x": "Discount_Percentage",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 94515,
+      "pearson": -0.0009915156543411473,
+      "spearman": -0.0009876284978737524
+    },
+    {
+      "x": "Stock_Availability",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": 0.003127581151601252,
+      "spearman": 0.0010711877821974118
+    },
+    {
+      "x": "Stock_Availability",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 95000,
+      "pearson": 0.003127581151601252,
+      "spearman": 0.0010711877821974118
+    },
+    {
+      "x": "Stock_Availability",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 94519,
+      "pearson": 0.0007374691368746857,
+      "spearman": 0.0007448821360540635
+    },
+    {
+      "x": "Store_Rating",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": -0.12517628059732375,
+      "spearman": -0.006637129347363709
+    },
+    {
+      "x": "Store_Rating",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 95000,
+      "pearson": -0.12517628059732375,
+      "spearman": -0.006637129347363709
+    },
+    {
+      "x": "Store_Rating",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 94524,
+      "pearson": -0.0005040928934662752,
+      "spearman": -0.0005166086950737581
+    },
+    {
+      "x": "Customer_Age",
+      "y": "Quantity_Sold",
+      "dataset": "raw",
+      "n": 95000,
+      "pearson": -0.004042631992770748,
+      "spearman": -0.0013530165371198025
+    },
+    {
+      "x": "Customer_Age",
+      "y": "Quantity_Sold",
+      "dataset": "all_valid",
+      "n": 95000,
+      "pearson": -0.004042631992770748,
+      "spearman": -0.0013530165371198025
+    },
+    {
+      "x": "Customer_Age",
+      "y": "Quantity_Sold",
+      "dataset": "typical",
+      "n": 94519,
+      "pearson": -0.0008382163584459117,
+      "spearman": -0.0008530536835861992
+    },
+    {
+      "x": "Return_Rate",
+      "y": "Total_Sales",
+      "dataset": "raw",
+      "n": 100000,
+      "pearson": -0.0010949613638263109,
+      "spearman": -0.0013492681031189268
+    },
+    {
+      "x": "Return_Rate",
+      "y": "Total_Sales",
+      "dataset": "all_valid",
+      "n": 99346,
+      "pearson": -0.0008704420238273331,
+      "spearman": -0.0011911730668321407
+    },
+    {
+      "x": "Return_Rate",
+      "y": "Total_Sales",
+      "dataset": "typical",
+      "n": 98849,
+      "pearson": -0.0006617163178576818,
+      "spearman": -0.0009477732014255321
+    }
+  ],
+  "corr": {
+    "raw": {
+      "Selling_Price": {
+        "Selling_Price": 1.0,
+        "Cost_Price": 0.6179,
+        "Discount_Percentage": 0.0021,
+        "Quantity_Sold": 0.5479,
+        "Total_Sales": -0.0028,
+        "Stock_Availability": 0.0009,
+        "Customer_Age": 0.002,
+        "Purchase_Frequency": 0.4922,
+        "Store_Rating": -0.0847,
+        "Return_Rate": -0.0037
+      },
+      "Cost_Price": {
+        "Selling_Price": 0.6179,
+        "Cost_Price": 1.0,
+        "Discount_Percentage": 0.0001,
+        "Quantity_Sold": 0.536,
+        "Total_Sales": -0.0021,
+        "Stock_Availability": -0.0002,
+        "Customer_Age": -0.0033,
+        "Purchase_Frequency": 0.4719,
+        "Store_Rating": -0.0834,
+        "Return_Rate": -0.0031
+      },
+      "Discount_Percentage": {
+        "Selling_Price": 0.0021,
+        "Cost_Price": 0.0001,
+        "Discount_Percentage": 1.0,
+        "Quantity_Sold": 0.0015,
+        "Total_Sales": -0.0037,
+        "Stock_Availability": 0.0081,
+        "Customer_Age": -0.0056,
+        "Purchase_Frequency": 0.0005,
+        "Store_Rating": -0.002,
+        "Return_Rate": 0.0015
+      },
+      "Quantity_Sold": {
+        "Selling_Price": 0.5479,
+        "Cost_Price": 0.536,
+        "Discount_Percentage": 0.0015,
+        "Quantity_Sold": 1.0,
+        "Total_Sales": -0.0001,
+        "Stock_Availability": 0.0031,
+        "Customer_Age": -0.004,
+        "Purchase_Frequency": 0.6822,
+        "Store_Rating": -0.1252,
+        "Return_Rate": -0.0039
+      },
+      "Total_Sales": {
+        "Selling_Price": -0.0028,
+        "Cost_Price": -0.0021,
+        "Discount_Percentage": -0.0037,
+        "Quantity_Sold": -0.0001,
+        "Total_Sales": 1.0,
+        "Stock_Availability": 0.001,
+        "Customer_Age": -0.0004,
+        "Purchase_Frequency": -0.0006,
+        "Store_Rating": -0.001,
+        "Return_Rate": -0.0011
+      },
+      "Stock_Availability": {
+        "Selling_Price": 0.0009,
+        "Cost_Price": -0.0002,
+        "Discount_Percentage": 0.0081,
+        "Quantity_Sold": 0.0031,
+        "Total_Sales": 0.001,
+        "Stock_Availability": 1.0,
+        "Customer_Age": -0.0061,
+        "Purchase_Frequency": 0.001,
+        "Store_Rating": 0.0009,
+        "Return_Rate": 0.0002
+      },
+      "Customer_Age": {
+        "Selling_Price": 0.002,
+        "Cost_Price": -0.0033,
+        "Discount_Percentage": -0.0056,
+        "Quantity_Sold": -0.004,
+        "Total_Sales": -0.0004,
+        "Stock_Availability": -0.0061,
+        "Customer_Age": 1.0,
+        "Purchase_Frequency": -0.003,
+        "Store_Rating": 0.0001,
+        "Return_Rate": 0.0006
+      },
+      "Purchase_Frequency": {
+        "Selling_Price": 0.4922,
+        "Cost_Price": 0.4719,
+        "Discount_Percentage": 0.0005,
+        "Quantity_Sold": 0.6822,
+        "Total_Sales": -0.0006,
+        "Stock_Availability": 0.001,
+        "Customer_Age": -0.003,
+        "Purchase_Frequency": 1.0,
+        "Store_Rating": -0.1058,
+        "Return_Rate": -0.0053
+      },
+      "Store_Rating": {
+        "Selling_Price": -0.0847,
+        "Cost_Price": -0.0834,
+        "Discount_Percentage": -0.002,
+        "Quantity_Sold": -0.1252,
+        "Total_Sales": -0.001,
+        "Stock_Availability": 0.0009,
+        "Customer_Age": 0.0001,
+        "Purchase_Frequency": -0.1058,
+        "Store_Rating": 1.0,
+        "Return_Rate": 0.0052
+      },
+      "Return_Rate": {
+        "Selling_Price": -0.0037,
+        "Cost_Price": -0.0031,
+        "Discount_Percentage": 0.0015,
+        "Quantity_Sold": -0.0039,
+        "Total_Sales": -0.0011,
+        "Stock_Availability": 0.0002,
+        "Customer_Age": 0.0006,
+        "Purchase_Frequency": -0.0053,
+        "Store_Rating": 0.0052,
+        "Return_Rate": 1.0
+      }
+    },
+    "cleaned_all_valid": {
+      "Selling_Price": {
+        "Selling_Price": 1.0,
+        "Cost_Price": 0.6236,
+        "Discount_Percentage": 0.0019,
+        "Quantity_Sold": 0.5491,
+        "Total_Sales": -0.0019,
+        "Stock_Availability": 0.001,
+        "Customer_Age": 0.0023,
+        "Purchase_Frequency": 0.505,
+        "Store_Rating": -0.0852,
+        "Return_Rate": -0.0038
+      },
+      "Cost_Price": {
+        "Selling_Price": 0.6236,
+        "Cost_Price": 1.0,
+        "Discount_Percentage": 0.0008,
+        "Quantity_Sold": 0.54,
+        "Total_Sales": -0.0036,
+        "Stock_Availability": -0.0005,
+        "Customer_Age": -0.0027,
+        "Purchase_Frequency": 0.487,
+        "Store_Rating": -0.0845,
+        "Return_Rate": -0.0033
+      },
+      "Discount_Percentage": {
+        "Selling_Price": 0.0019,
+        "Cost_Price": 0.0008,
+        "Discount_Percentage": 1.0,
+        "Quantity_Sold": 0.0015,
+        "Total_Sales": -0.0034,
+        "Stock_Availability": 0.0081,
+        "Customer_Age": -0.0056,
+        "Purchase_Frequency": -0.0003,
+        "Store_Rating": -0.002,
+        "Return_Rate": 0.0015
+      },
+      "Quantity_Sold": {
+        "Selling_Price": 0.5491,
+        "Cost_Price": 0.54,
+        "Discount_Percentage": 0.0015,
+        "Quantity_Sold": 1.0,
+        "Total_Sales": -0.0009,
+        "Stock_Availability": 0.0031,
+        "Customer_Age": -0.004,
+        "Purchase_Frequency": 0.6951,
+        "Store_Rating": -0.1252,
+        "Return_Rate": -0.0039
+      },
+      "Total_Sales": {
+        "Selling_Price": -0.0019,
+        "Cost_Price": -0.0036,
+        "Discount_Percentage": -0.0034,
+        "Quantity_Sold": -0.0009,
+        "Total_Sales": 1.0,
+        "Stock_Availability": 0.0024,
+        "Customer_Age": 0.0003,
+        "Purchase_Frequency": -0.0006,
+        "Store_Rating": -0.0015,
+        "Return_Rate": -0.0009
+      },
+      "Stock_Availability": {
+        "Selling_Price": 0.001,
+        "Cost_Price": -0.0005,
+        "Discount_Percentage": 0.0081,
+        "Quantity_Sold": 0.0031,
+        "Total_Sales": 0.0024,
+        "Stock_Availability": 1.0,
+        "Customer_Age": -0.0061,
+        "Purchase_Frequency": 0.0021,
+        "Store_Rating": 0.0009,
+        "Return_Rate": 0.0002
+      },
+      "Customer_Age": {
+        "Selling_Price": 0.0023,
+        "Cost_Price": -0.0027,
+        "Discount_Percentage": -0.0056,
+        "Quantity_Sold": -0.004,
+        "Total_Sales": 0.0003,
+        "Stock_Availability": -0.0061,
+        "Customer_Age": 1.0,
+        "Purchase_Frequency": -0.0027,
+        "Store_Rating": 0.0001,
+        "Return_Rate": 0.0006
+      },
+      "Purchase_Frequency": {
+        "Selling_Price": 0.505,
+        "Cost_Price": 0.487,
+        "Discount_Percentage": -0.0003,
+        "Quantity_Sold": 0.6951,
+        "Total_Sales": -0.0006,
+        "Stock_Availability": 0.0021,
+        "Customer_Age": -0.0027,
+        "Purchase_Frequency": 1.0,
+        "Store_Rating": -0.1087,
+        "Return_Rate": -0.006
+      },
+      "Store_Rating": {
+        "Selling_Price": -0.0852,
+        "Cost_Price": -0.0845,
+        "Discount_Percentage": -0.002,
+        "Quantity_Sold": -0.1252,
+        "Total_Sales": -0.0015,
+        "Stock_Availability": 0.0009,
+        "Customer_Age": 0.0001,
+        "Purchase_Frequency": -0.1087,
+        "Store_Rating": 1.0,
+        "Return_Rate": 0.0052
+      },
+      "Return_Rate": {
+        "Selling_Price": -0.0038,
+        "Cost_Price": -0.0033,
+        "Discount_Percentage": 0.0015,
+        "Quantity_Sold": -0.0039,
+        "Total_Sales": -0.0009,
+        "Stock_Availability": 0.0002,
+        "Customer_Age": 0.0006,
+        "Purchase_Frequency": -0.006,
+        "Store_Rating": 0.0052,
+        "Return_Rate": 1.0
+      }
+    },
+    "cleaned_typical": {
+      "Selling_Price": {
+        "Selling_Price": 1.0,
+        "Cost_Price": -0.0034,
+        "Discount_Percentage": 0.0028,
+        "Quantity_Sold": -0.0018,
+        "Total_Sales": -0.0018,
+        "Stock_Availability": 0.0038,
+        "Customer_Age": 0.0062,
+        "Purchase_Frequency": -0.0,
+        "Store_Rating": 0.0032,
+        "Return_Rate": -0.0058
+      },
+      "Cost_Price": {
+        "Selling_Price": -0.0034,
+        "Cost_Price": 1.0,
+        "Discount_Percentage": -0.0031,
+        "Quantity_Sold": 0.0024,
+        "Total_Sales": -0.0007,
+        "Stock_Availability": 0.0003,
+        "Customer_Age": 0.001,
+        "Purchase_Frequency": -0.005,
+        "Store_Rating": 0.0007,
+        "Return_Rate": -0.0022
+      },
+      "Discount_Percentage": {
+        "Selling_Price": 0.0028,
+        "Cost_Price": -0.0031,
+        "Discount_Percentage": 1.0,
+        "Quantity_Sold": -0.001,
+        "Total_Sales": -0.0036,
+        "Stock_Availability": 0.0081,
+        "Customer_Age": -0.0057,
+        "Purchase_Frequency": 0.0009,
+        "Store_Rating": -0.0024,
+        "Return_Rate": 0.0011
+      },
+      "Quantity_Sold": {
+        "Selling_Price": -0.0018,
+        "Cost_Price": 0.0024,
+        "Discount_Percentage": -0.001,
+        "Quantity_Sold": 1.0,
+        "Total_Sales": -0.0012,
+        "Stock_Availability": 0.0007,
+        "Customer_Age": -0.0008,
+        "Purchase_Frequency": 0.0031,
+        "Store_Rating": -0.0005,
+        "Return_Rate": -0.0029
+      },
+      "Total_Sales": {
+        "Selling_Price": -0.0018,
+        "Cost_Price": -0.0007,
+        "Discount_Percentage": -0.0036,
+        "Quantity_Sold": -0.0012,
+        "Total_Sales": 1.0,
+        "Stock_Availability": 0.0027,
+        "Customer_Age": 0.0003,
+        "Purchase_Frequency": -0.0011,
+        "Store_Rating": -0.0006,
+        "Return_Rate": -0.0007
+      },
+      "Stock_Availability": {
+        "Selling_Price": 0.0038,
+        "Cost_Price": 0.0003,
+        "Discount_Percentage": 0.0081,
+        "Quantity_Sold": 0.0007,
+        "Total_Sales": 0.0027,
+        "Stock_Availability": 1.0,
+        "Customer_Age": -0.0061,
+        "Purchase_Frequency": -0.0004,
+        "Store_Rating": 0.0009,
+        "Return_Rate": 0.0003
+      },
+      "Customer_Age": {
+        "Selling_Price": 0.0062,
+        "Cost_Price": 0.001,
+        "Discount_Percentage": -0.0057,
+        "Quantity_Sold": -0.0008,
+        "Total_Sales": 0.0003,
+        "Stock_Availability": -0.0061,
+        "Customer_Age": 1.0,
+        "Purchase_Frequency": 0.0015,
+        "Store_Rating": -0.0011,
+        "Return_Rate": 0.0004
+      },
+      "Purchase_Frequency": {
+        "Selling_Price": -0.0,
+        "Cost_Price": -0.005,
+        "Discount_Percentage": 0.0009,
+        "Quantity_Sold": 0.0031,
+        "Total_Sales": -0.0011,
+        "Stock_Availability": -0.0004,
+        "Customer_Age": 0.0015,
+        "Purchase_Frequency": 1.0,
+        "Store_Rating": 0.0018,
+        "Return_Rate": -0.0055
+      },
+      "Store_Rating": {
+        "Selling_Price": 0.0032,
+        "Cost_Price": 0.0007,
+        "Discount_Percentage": -0.0024,
+        "Quantity_Sold": -0.0005,
+        "Total_Sales": -0.0006,
+        "Stock_Availability": 0.0009,
+        "Customer_Age": -0.0011,
+        "Purchase_Frequency": 0.0018,
+        "Store_Rating": 1.0,
+        "Return_Rate": 0.0047
+      },
+      "Return_Rate": {
+        "Selling_Price": -0.0058,
+        "Cost_Price": -0.0022,
+        "Discount_Percentage": 0.0011,
+        "Quantity_Sold": -0.0029,
+        "Total_Sales": -0.0007,
+        "Stock_Availability": 0.0003,
+        "Customer_Age": 0.0004,
+        "Purchase_Frequency": -0.0055,
+        "Store_Rating": 0.0047,
+        "Return_Rate": 1.0
+      }
+    }
+  },
+  "consistency": {
+    "n_checked": 89541,
+    "pearson_total_vs_price_x_qty": 0.0009960632105840013,
+    "pearson_total_vs_discounted": 8.004265390045897e-05,
+    "share_within_1pct_gross": 0.0502563071665494,
+    "share_within_1pct_discounted": 0.03015378429992964,
+    "median_recorded": 50265.18434993638,
+    "median_calculated": 4938.840565810931,
+    "sales_category": [
+      {
+        "Sales_Category": "High Sales",
+        "count": 33348,
+        "mean": 50372.35718389606,
+        "median": 50226.64011566451,
+        "min": 23.913505922195327,
+        "max": 129463.78806199146
+      },
+      {
+        "Sales_Category": "Low Sales",
+        "count": 33059,
+        "mean": 50425.744557062295,
+        "median": 50225.697982884354,
+        "min": 2.080548355261272,
+        "max": 141640.19152282472
+      },
+      {
+        "Sales_Category": "Medium Sales",
+        "count": 32939,
+        "mean": 50475.455637528365,
+        "median": 50364.19879095174,
+        "min": 2.214592639837065,
+        "max": 134648.38206923567
+      }
+    ],
+    "sales_category_kruskal_p": 0.703391894351904
+  },
+  "product_name_category_overlap": 5,
+  "unit_margin_negative_share_typical": 43.12913721530349
+}
