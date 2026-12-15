@@ -59,26 +59,7 @@ streamlit run app.py
 Pages: Executive Overview, Pricing and Sales, Customer Behaviour, Inventory and Returns, Data Quality and Methodology.
 Sidebar filters cover category, brand, season, gender, customer type, age, selling price and discount. "Observation set" switches between all valid records and typical records (flagged extremes excluded). "Reset filters" restores the defaults. Range filters apply only once narrowed, so records with a missing value are not dropped silently.
 
-## Upload to GitHub
-1. Create an empty repository on github.com (no README).
-2. In the project folder:
-```bash
-git init
-git add .
-git commit -m "Retail Threads dashboard"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
-The cleaned CSV is about 37 MB and the raw CSV about 21 MB; both are under GitHub's 100 MB per-file limit (GitHub warns above 50 MB). If you would rather keep the repository small, delete `clothing_sales_cleaned.csv` and `cleaning_stats.json` from the commit and add a build step that runs `python preprocess.py` first; the app needs those files to exist.
-
-## Deploy on Streamlit Community Cloud
-1. Sign in at share.streamlit.io with GitHub.
-2. Choose "Create app", pick the repository, branch `main` and main file `app.py`.
-3. Click Deploy. Dependencies are installed from `requirements.txt`.
-
-The dashboard has **not** been deployed by this project's author yet; no public URL exists until you complete the steps above.
-
+=
 ## Testing performed
 Executed in a Linux container with Streamlit's `AppTest` harness and a live server health check:
 - `python preprocess.py` and the notebook run end to end without errors; the cleaned CSV, stats and log are regenerated.
